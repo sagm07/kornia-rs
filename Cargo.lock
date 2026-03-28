@@ -14870,6 +14870,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "smol_vlm2_onnx"
+version = "0.1.11"
+dependencies = [
+ "argh",
+ "env_logger",
+ "kornia",
+ "kornia-image",
+ "kornia-tensor",
+ "log",
+ "ort",
+ "ort-sys",
+]
+
+[[package]]
 name = "smol_vlm2_video"
 version = "0.1.0"
 dependencies = [
